@@ -1,5 +1,5 @@
 context:
-  version: "4.5.2"
+  version: "4.5.3"
 
 package:
   name: servestatic
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/s/servestatic/servestatic-${{ version }}.tar.gz
-    sha256: 139505304362149a027cf744582f1611f2c021497a6077a57d83b47bbf451ce8
+    sha256: 05c0d0b424c7acf6b766ff573622794a1718b097273a9bc818c012b8f01843d5
 
 build:
   number: 0
